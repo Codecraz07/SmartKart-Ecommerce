@@ -1,0 +1,130 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - SmartKart</title>
+
+
+<link rel="stylesheet" href={% static 'css/contact.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="contact-container">
+
+    <div class="contact-header">
+        <h1>Contact Us</h1>
+        <p>We're here to help you 24/7</p>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <!-- LEFT SIDE -->
+
+        <div class="contact-form">
+
+            <h2>Send Message</h2>
+
+            <form onsubmit="sendMessage(event)">
+
+                <input type="text"
+                placeholder="Full Name"
+                required>
+
+                <input type="email"
+                placeholder="Email Address"
+                required>
+
+                <input type="tel"
+                placeholder="Mobile Number"
+                required>
+
+                <textarea
+                placeholder="Write your message..."
+                rows="6"
+                required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <div class="info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Lucknow, Uttar Pradesh, India</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 9876543210</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-envelope"></i>
+                <span>support@smartkart.com</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-clock"></i>
+                <span>24/7 Customer Support</span>
+            </div>
+
+            <div class="social">
+
+                <a href="#"><i class="fab fa-facebook"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MAP -->
+
+    <div class="map-section">
+
+        <h2>Our Location</h2>
+
+        <iframe
+        src="https://maps.google.com/maps?q=Lucknow&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        allowfullscreen="">
+        </iframe>
+
+    </div>
+
+</div>
+
+<script>
+
+function sendMessage(event){
+
+    event.preventDefault();
+
+    alert("Message Sent Successfully!");
+
+}
+
+</script>
+
+</body>
+</html>

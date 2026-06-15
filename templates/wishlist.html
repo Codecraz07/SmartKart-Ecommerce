@@ -1,0 +1,152 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Wishlist - SmartKart</title>
+
+<link rel="stylesheet" href={% static 'css/wishlist.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="wishlist-container">
+
+    <h2>❤️ My Wishlist (3 Items)</h2>
+
+    <!-- PRODUCT 1 -->
+
+    <div class="wishlist-item">
+
+        <img src="https://images.jdmagicbox.com/quickquotes/images_main/samsung-smart-watch-28-02-2024-37-272767605-nfdz0s9b.png" alt="Watch">
+
+        <div class="item-info">
+
+            <h3>Smart Watch Pro Max</h3>
+
+            <p>Bluetooth Calling | Heart Rate Monitor</p>
+
+            <div class="price">
+
+                ₹1,499
+
+                <span>₹4,999</span>
+
+                <span class="discount">70% OFF</span>
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button class="cart-btn">
+                Move To Cart
+            </button>
+
+            <button class="remove-btn"
+            onclick="removeItem(this)">
+                Remove
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+
+    <div class="wishlist-item">
+
+        <img src="https://m.media-amazon.com/images/I/61oPWuyuT2L._SL1500_.jpg">
+
+        <div class="item-info">
+
+            <h3>boAt Airdopes 141</h3>
+
+            <p>42 Hours Playback</p>
+
+            <div class="price">
+
+                ₹999
+
+                <span>₹2,999</span>
+
+                <span class="discount">66% OFF</span>
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button class="cart-btn"
+onclick="window.location.href='cart/'">
+    Move To Cart
+</button>
+
+            <button class="remove-btn"
+            onclick="removeItem(this)">
+                Remove
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="wishlist-item">
+
+        <img src="https://i.pinimg.com/736x/66/36/8f/66368f92ba3d2a133897a290a87022ff.jpg">
+
+        <div class="item-info">
+
+            <h3>Nike  Shoes</h3>
+
+            <p>Premium Sports Shoes</p>
+
+            <div class="price">
+
+                ₹5,599
+
+                <span>₹10,499</span>
+
+                <span class="discount">51% OFF</span>
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button class="cart-btn">
+                Move To Cart
+            </button>
+
+            <button class="remove-btn"
+            onclick="removeItem(this)">
+                Remove
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function removeItem(btn){
+
+    btn.closest('.wishlist-item').remove();
+
+}
+
+</script>
+
+</body>
+</html>

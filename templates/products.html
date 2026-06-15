@@ -1,0 +1,201 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartKart Products</title>
+
+<link rel="stylesheet" href={% static 'css/products.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div>📱 Download App</div>
+    <div>🏪 Become a Seller</div>
+    <div>❓ Help & Support</div>
+    <div class="sale">🔥 Big Summer Sale is Live! Up to 70% OFF</div>
+    <div>Track Order</div>
+</div>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+    <i class="fa-solid fa-cart-shopping logo-cart"></i>
+
+    <div>
+        <h2>Smart<span>Kart</span></h2>
+        <p>Smart Shopping, Better Living</p>
+    </div>
+</div>
+
+<div class="search-box">
+    <input type="text" placeholder="Search for products, brands and more">
+    <button>Search</button>
+</div>
+
+<div class="nav-icons">
+    <a href="login-page/"><i class="fa-regular fa-user"></i> Login</a>
+    <a href="wishlist/"><i class="fa-regular fa-heart"></i> Wishlist</a>
+    <a href="cart/"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+</div>
+
+
+
+</header>
+
+<!-- MENU -->
+<nav>
+<div class="all-category-btn">
+<i class="fa-solid fa-bars"></i>
+All Categories
+</div>
+
+<a href="index-page/">Home</a>
+
+<a href="products/?category=electronics">
+Electronics
+</a>
+
+<a href="products/?category=fashion">
+Fashion
+</a>
+
+<a href="products/?category=beauty">
+Beauty
+</a>
+
+<a href="products/?category=sports">
+Sports
+</a>
+
+<a href="#">Toys & Games</a>
+<a href="#">Offers</a>
+
+<a href="product-details/" class="details-btn">
+    View Details
+</a>
+
+<a class="deal-link" href="#">⚡ Deals of the Day</a>
+</nav>
+
+<!-- MAIN -->
+
+<div class="container">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<h3>Categories</h3>
+
+<label><input type="radio" checked> All Categories</label>
+<label><input type="radio"> Electronics</label>
+<label><input type="radio"> Fashion</label>
+<label><input type="radio"> Home & Kitchen</label>
+<label><input type="radio"> Beauty</label>
+<label><input type="radio"> Sports</label>
+
+<hr>
+
+<h3>Price Range</h3>
+
+<label><input type="checkbox"> Under ₹500</label>
+<label><input type="checkbox"> ₹500 - ₹1000</label>
+<label><input type="checkbox"> ₹1000 - ₹5000</label>
+<label><input type="checkbox"> Above ₹5000</label>
+
+<hr>
+
+<button class="apply-btn">Apply</button>
+
+</a>
+
+</aside>
+
+<!-- PRODUCTS -->
+
+<section class="content">
+
+<div class="title-row">
+<h1>All Products</h1>
+
+<select>
+<option>Popularity</option>
+<option>Price Low To High</option>
+<option>Price High To Low</option>
+</select>
+</div>
+
+<div class="filter-row">
+
+<input type="text" placeholder="Search Products">
+
+<select>
+<option>All Categories</option>
+</select>
+
+<select>
+<option>Price Low To High</option>
+</select>
+
+
+</div>
+
+<div class="product-grid">
+
+{% for product in products %}
+
+<div class="card">
+
+
+<img
+src="{{ product.image.url }}"
+alt="{{ product.name }}">
+
+<h3>
+{{ product.name }}
+</h3>
+
+<p class="price">
+₹{{ product.price }}
+</p>
+
+<p>
+{{ product.description }}
+</p>
+
+<div class="buttons">
+
+<button>
+Add To Cart
+</button>
+
+<a href="/product-details/">
+
+<button class="details">
+View Details
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</section>
+
+</div>
+
+</body>
+</html>

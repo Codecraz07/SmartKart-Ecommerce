@@ -1,0 +1,182 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile - SmartKart</title>
+
+<link rel="stylesheet" href={% static 'css/profile.css'  %}>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="profile-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="user-box">
+
+<form method="POST"
+enctype="multipart/form-data">
+
+{% csrf_token %}
+
+<div class="profile-wrapper">
+
+{% if profile.image %}
+
+<img
+src="{{ profile.image.url }}"
+class="profile-pic">
+
+{% else %}
+
+<div class="avatar-circle">
+{{ request.user.first_name|first|upper }}
+</div>
+
+{% endif %}
+
+<label
+for="profileUpload"
+class="camera-btn">
+
+<i class="fa-solid fa-camera"></i>
+
+</label>
+
+<input
+type="file"
+id="profileUpload"
+name="profile_pic"
+hidden
+onchange="this.form.submit()">
+
+</div>
+
+</form>
+
+<h3>{{ request.user.first_name }}</h3>
+
+<p>{{ request.user.email }}</p>
+
+</div>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-user"></i>
+                My Profile
+            </li>
+
+            <li onclick="window.location.href='orders/'">
+                <i class="fa-solid fa-box"></i>
+                My Orders
+            </li>
+            
+
+            <li onclick="window.location.href='wishlist/'">
+                <i class="fa-solid fa-heart"></i>
+                Wishlist
+            </li>
+
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                Saved Addresses
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                Account Settings
+            </li>
+
+            <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+        <div class="profile-card">
+
+            <h2>Personal Information</h2>
+
+            <div class="form-group">
+    <label>Full Name</label>
+     <input type="text" value="{{ request.user.first_name }}">
+</div>
+
+<div class="form-group">
+    <label>Email</label>
+    <input type="email" value="{{ request.user.email }}">
+</div>
+
+<div class="form-group">
+    <label>Mobile Number</label>
+    <input type="text" value="{{ request.user.last_name }}">
+   
+            <div class="form-group">
+                <label>Gender</label>
+
+                <select>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </div>
+
+            <button class="save-btn">
+                Save Changes
+            </button>
+
+        </div>
+
+        <!-- QUICK CARDS -->
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fa-solid fa-box"></i>
+                <h3>12 Orders</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-heart"></i>
+                <h3>8 Wishlist</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>3 Addresses</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function logout(){
+
+    alert("Logged Out Successfully");
+
+    window.location.href="/logout/";
+
+}
+
+</script>
+
+</body>
+</html>

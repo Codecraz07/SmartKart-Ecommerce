@@ -1,0 +1,182 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Orders - SmartKart</title>
+
+
+<link rel="stylesheet" href={% static 'css/orders.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="orders-container">
+
+    <div class="page-title">
+        <h2>📦 My Orders</h2>
+        <p>Track and manage your orders</p>
+    </div>
+
+    <!-- ORDER 1 -->
+
+    <div class="order-card">
+
+        <div class="product-img">
+            <img src="https://images.jdmagicbox.com/quickquotes/images_main/samsung-smart-watch-28-02-2024-37-272767605-nfdz0s9b.png">
+        </div>
+
+        <div class="product-details">
+
+            <h3>Smart Watch Pro Max</h3>
+
+            <p>Order ID: SK2026001</p>
+
+            <p>Ordered On: 12 June 2026</p>
+
+            <p>Expected Delivery: 16 June 2026</p>
+
+            <span class="status delivered">
+                Delivered
+            </span>
+
+        </div>
+
+        <div class="order-actions">
+
+
+            <button onclick="window.location.href='track-order/'">
+    Track Order
+</button>
+
+            <button onclick="downloadInvoice()">
+                Invoice
+            </button>
+
+            <button onclick="buyAgain()">
+                Buy Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ORDER 2 -->
+
+    <div class="order-card">
+
+        <div class="product-img">
+            <img src="https://m.media-amazon.com/images/I/61oPWuyuT2L._SL1500_.jpg">
+        </div>
+
+        <div class="product-details">
+
+            <h3>boAt Airdopes 141</h3>
+
+            <p>Order ID: SK2026002</p>
+
+            <p>Ordered On: 14 June 2026</p>
+
+            <p>Expected Delivery: 18 June 2026</p>
+
+            <span class="status shipped">
+                Shipped
+            </span>
+
+        </div>
+
+        <div class="order-actions">
+
+            <button onclick="trackOrder()">
+                Track Order
+            </button>
+
+            <button onclick="downloadInvoice()">
+                Invoice
+            </button>
+
+            <button onclick="cancelOrder()">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ORDER 3 -->
+
+    <div class="order-card">
+
+        <div class="product-img">
+            <img src="https://m.media-amazon.com/images/I/71GuG6+fikL._SL1500_.jpg">
+        </div>
+
+        <div class="product-details">
+
+            <h3>ASUS VivoBook 15</h3>
+
+            <p>Order ID: SK2026003</p>
+
+            <p>Ordered On: 15 June 2026</p>
+
+            <p>Expected Delivery: 20 June 2026</p>
+
+            <span class="status processing">
+                Processing
+            </span>
+
+        </div>
+
+        <div class="order-actions">
+
+            <button onclick="trackOrder()">
+                Track Order
+            </button>
+
+            <button onclick="downloadInvoice()">
+                Invoice
+            </button>
+
+            <button onclick="cancelOrder()">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function trackOrder(){
+    alert("Order Tracking Page Coming Soon");
+}
+
+function downloadInvoice(){
+    alert("Invoice Download Started");
+}
+
+function buyAgain(){
+    window.location.href="products/";
+}
+
+function cancelOrder(){
+
+    let confirmCancel =
+    confirm("Are you sure you want to cancel this order?");
+
+    if(confirmCancel){
+        alert("Order Cancelled Successfully");
+    }
+
+}
+
+</script>
+
+</body>
+</html>

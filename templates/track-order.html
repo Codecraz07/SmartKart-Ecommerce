@@ -1,0 +1,141 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track Order - SmartKart</title>
+
+<link rel="stylesheet" href={% static 'css/track-order.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>Track Your Order</h1>
+
+        <p>Order ID: SK2026001</p>
+
+    </div>
+
+    <!-- PRODUCT INFO -->
+
+    <div class="product-card">
+
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT-1UEOnMlZjf8bF1tm-M-FDevHK_f_NfoUpQ6y8O5mSHUQzUbYLCY2UVtZr2I-0vjOuxZBdcpiv74GBexMZrz6KrcywBFjlSpgD_E9YWW6FwO8xyx7fqwoUA" alt="Product">
+
+        <div class="product-info">
+
+            <h2>Smart Watch Pro Max</h2>
+
+            <p>Bluetooth Calling Smart Watch</p>
+
+            <h3>₹1,499</h3>
+
+        </div>
+
+    </div>
+
+    <!-- TRACKING TIMELINE -->
+
+    <div class="timeline">
+
+        <div class="step active">
+
+            <div class="circle">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+            <p>Order Placed</p>
+
+        </div>
+
+        <div class="step active">
+
+            <div class="circle">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+            <p>Packed</p>
+
+        </div>
+
+        <div class="step active">
+
+            <div class="circle">
+                <i class="fa-solid fa-truck"></i>
+            </div>
+
+            <p>Shipped</p>
+
+        </div>
+
+        <div class="step">
+
+            <div class="circle">
+                <i class="fa-solid fa-box"></i>
+            </div>
+
+            <p>Out For Delivery</p>
+
+        </div>
+
+        <div class="step">
+
+            <div class="circle">
+                <i class="fa-solid fa-house"></i>
+            </div>
+
+            <p>Delivered</p>
+
+        </div>
+
+    </div>
+
+    <!-- DELIVERY DETAILS -->
+
+    <div class="address-box">
+
+        <h2>Delivery Address</h2>
+
+        <p>
+        Dileep Sharma<br>
+        bhatni, Deoria<br>
+        up - 274701<br>
+        Mobile: +91 8707010864
+        </p>
+
+    </div>
+
+    <!-- SUPPORT -->
+
+    <div class="support">
+
+        <button onclick="contactSupport()">
+
+            Contact Support
+
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+function contactSupport(){
+
+    window.location.href="contact/";
+
+}
+
+</script>
+
+</body>
+</html>

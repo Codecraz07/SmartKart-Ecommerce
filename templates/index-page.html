@@ -1,0 +1,422 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartKart</title>
+
+<link rel="stylesheet" href="{% static 'css/home-page.css' %}">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+
+<div>📱 Download App</div>
+
+<div>🏪 Become a Seller</div>
+
+<div>❓ Help & Support</div>
+
+<div class="sale">
+🔥 Big Summer Sale is Live! Up to 70% OFF
+</div>
+
+<div>Track Order</div>
+
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+
+<div class="logo">
+
+<i class="fa-solid fa-cart-shopping logo-cart"></i>
+
+<div>
+<h2>Smart<span>Kart</span></h2>
+<p>Smart Shopping, Better Living</p>
+</div>
+
+</div>
+
+<div class="search-box">
+    <input type="text"
+    id="searchInput"
+    placeholder="Search products...">
+
+    <button onclick="searchProduct()">
+        Search
+    </button>
+</div>
+
+
+<div class="nav-icons">
+
+    <a href="/login-page/" class="login-btn">
+        <i class="fa-solid fa-right-to-bracket"></i>
+        <span>Login</span>
+    </a>
+
+    
+
+    <a href="/profile/">
+        <i class="fa-regular fa-user"></i>
+        <span>Profile</span>
+    </a>
+
+    <a href="/wishlist/">
+        <i class="fa-regular fa-heart"></i>
+        <span>Wishlist</span>
+    </a>
+
+    <a href="/cart/">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Cart</span>
+    </a>
+
+    <a href="/orders/">
+        <i class="fa-solid fa-box"></i>
+        <span>Orders</span>
+    </a>
+
+    <a href="/admin/" class="admin-btn">
+        <i class="fa-solid fa-user-shield"></i>
+        <span>Admin</span>
+    </a>
+
+</div>
+
+<a href="/products/" class="view-products-btn">
+    View All Products
+</a>
+
+</header>
+
+<!-- MENU -->
+
+<!-- MENU -->
+
+<nav>
+
+    <div class="category-wrapper">
+
+        <div class="all-category-btn" onclick="toggleCategory()">
+            <i class="fa-solid fa-bars"></i>
+            All Categories
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+
+        <div class="category-dropdown" id="categoryDropdown">
+
+            <a href="/index-page/">📱Home</a>
+            <a href="/products/?category=electronics">⚡Electronics</a>
+            <a href="/products/?category=fashion">🛍️Fashion</a>
+            <a href="/products/?category=beauty">💇‍♀️Beauty</a>
+            <a href="/products/?category=sports">⚽Sports</a>
+            <a href="#">🧸 Toys</a>
+            <a href="#">💰Offers</a>
+            <a href="#">📚 Books</a>
+
+        </div>
+
+    </div>
+
+     <a href="/index-page/">📱Home</a>
+            <a href="/products/?category=electronics">⚡Electronics</a>
+            <a href="/products/?category=fashion">🛍️Fashion</a>
+            <a href="/products/?category=beauty">💇‍♀️Beauty</a>
+            <a href="/products/?category=sports">⚽Sports</a>
+            <a href="#">🧸 Toys</a>
+            <a href="#">💰Offers</a>
+            <a href="#">📚 Books</a>
+
+    <a class="deal-link" href="#">
+        🤝 Deals of the Day
+    </a>
+
+</nav>
+
+<section class="hero">
+
+    <img src="{% static 'image/2-Sales-Blog-1200x343.png' %}" alt="Banner">
+
+    <div class="hero-text">
+        <h4>Super Value Deals</h4>
+        <h1>Mega Shopping Days</h1>
+        <p>Best offers on bestsellers.</p>
+        <h2>Up to 70% OFF</h2>
+        <button onclick="window.location.href='/products/'">
+    Shop Now
+</button>
+    </div>
+
+</section>
+
+
+<section class="products">
+
+<div class="section-header">
+
+<h2>Best Deals For You</h2>
+
+<a href="#" class="view-all">
+View All →
+</a>
+
+</div>
+
+<div class="product-grid">
+
+<div class="card">
+
+<span class="discount">70% OFF</span>
+
+<img src="https://images.jdmagicbox.com/quickquotes/images_main/samsung-smart-watch-28-02-2024-37-272767605-nfdz0s9b.png">
+
+<h3>Smart Watch</h3>
+
+<p class="price">₹1499</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<span class="discount">66% OFF</span>
+
+<img src="https://m.media-amazon.com/images/I/61oPWuyuT2L._SL1500_.jpg">
+
+<h3>boAt Airdopes</h3>
+
+<p class="price">₹999</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<span class="discount">34% OFF</span>
+
+<img src="https://m.media-amazon.com/images/I/71GuG6+fikL._SL1500_.jpg">
+
+<h3>ASUS Vivobook</h3>
+
+<p class="price">₹92,990</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<span class="discount">51% OFF</span>
+
+<img src="https://i.pinimg.com/736x/66/36/8f/66368f92ba3d2a133897a290a87022ff.jpg">
+
+<h3>Nike Shoes</h3>
+
+<p class="price">₹5,599</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<span class="discount">53% OFF</span>
+
+<img src="https://m.media-amazon.com/images/I/71px9ZGCzLL._SX679_.jpg">
+
+<h3>Skybags Backpack</h3>
+
+<p class="price">₹699</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<span class="discount">50% OFF</span>
+
+<img src="https://india.zendiamond.com/cdn/shop/files/Picture_M_6.jpg?v=1757069928&width=600">
+
+<h3>Wild Stone</h3>
+
+<p class="price">₹8,999</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<div>
+🚚 Free Delivery
+</div>
+
+<div>
+↩ Easy Returns
+</div>
+
+<div>
+🔒 Secure Payments
+</div>
+
+<div>
+🏷 Best Price
+</div>
+
+<div>
+🎧 24/7 Support
+</div>
+
+</section>
+
+<script src="{% static 'js/script.js' %}"></script>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-col">
+            <h4>ABOUT</h4>
+            <li><a href="contact/">Contact Us</a></li>
+            <a href="about/">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">SmartKart Stories</a>
+            <a href="#">Press</a>
+            <a href="#">Corporate Information</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>GROUP COMPANIES</h4>
+            <a href="#">SmartFashion</a>
+            <a href="#">SmartTravel</a>
+            <a href="#">SmartPay</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>HELP</h4>
+            <a href="#">Payments</a>
+            <a href="#">Shipping</a>
+            <a href="#">Cancellation & Returns</a>
+            <a href="#">FAQ</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>CONSUMER POLICY</h4>
+            <a href="#">Terms Of Use</a>
+            <a href="#">Security</a>
+            <a href="#">Privacy</a>
+            <a href="#">Sitemap</a>
+            <a href="#">Grievance Redressal</a>
+        </div>
+
+        <div class="footer-col address">
+            <h4>Mail Us:</h4>
+
+            <p>
+                SmartKart Pvt. Ltd.<br>
+                Gorakhpr, Uttar Pradesh<br>
+                India - 273209
+            </p>
+
+            <h4>Social:</h4>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook"></i></a>
+
+                <a href="https://x.com/mr_dilip_07k"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-youtube"></i></a>
+
+                <a href="https://www.instagram.com/p/DP6sHAbCb-H/?igsh=aHNud3QyazRrYTV2"><i class="fab fa-instagram"></i></a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-col address">
+            <h4>Registered Office Address:</h4>
+
+            <p>
+                SmartKart Private Limited,<br>
+                Civil Lines, gorakhpr,<br>
+                Uttar Pradesh, India
+            </p>
+
+            <p>
+                Phone: +91 8707010864
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <div>🛒 Become a Seller</div>
+
+        <div>📢 Advertise</div>
+
+        <div>🎁 Gift Cards</div>
+
+        <div>❓ Help Center</div>
+
+        <div>© 2026 SmartKart.com</div>
+
+        <div class="payments">
+            💳 VISA &nbsp; 💳 MasterCard &nbsp; 💳 RuPay
+        </div>
+
+    </div>
+
+</footer>
+
+
+    <!-- Aapka poora HTML code -->
+
+    <script>
+
+    function searchProduct(){
+
+        let search =
+        document.getElementById("searchInput")
+        .value.toLowerCase();
+
+        if(search.includes("watch")){
+            window.location.href="product-details/";
+        }
+        else{
+            alert("Product Not Found");
+        }
+
+    }
+
+    </script>
+
+    <script src="{% static 'js/script.js' %}"></script>
+
+
+</body>
+</html>

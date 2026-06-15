@@ -1,0 +1,153 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+}
+
+/* HERO */
+
+.about-hero{
+background:linear-gradient(135deg,#2874f0,#0047ff);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.about-hero h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+/* COMPANY */
+
+.about-company{
+padding:60px 10%;
+background:white;
+}
+
+.about-text h2{
+margin-bottom:20px;
+color:#2874f0;
+}
+
+.about-text p{
+line-height:1.8;
+font-size:18px;
+}
+
+/* MISSION */
+
+.mission-vision{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+padding:50px 10%;
+}
+
+.box{
+background:white;
+padding:30px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.box i{
+font-size:45px;
+color:#2874f0;
+margin-bottom:15px;
+}
+
+/* WHY US */
+
+.why-us{
+padding:60px 10%;
+text-align:center;
+}
+
+.why-us h2{
+margin-bottom:30px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.feature{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:50px 10%;
+}
+
+.stat-box{
+background:#2874f0;
+color:white;
+padding:25px;
+border-radius:10px;
+text-align:center;
+}
+
+/* TEAM */
+
+.team{
+padding:60px 10%;
+text-align:center;
+}
+
+.team h2{
+margin-bottom:30px;
+}
+
+.team-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.member{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.member img{
+width:120px;
+height:120px;
+border-radius:50%;
+margin-bottom:15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.mission-vision,
+.features,
+.stats,
+.team-grid{
+grid-template-columns:1fr;
+}
+
+.about-hero h1{
+font-size:35px;
+}
+
+}

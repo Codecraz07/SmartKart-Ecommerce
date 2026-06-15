@@ -1,0 +1,183 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartKart Admin Dashboard</title>
+
+<link rel="stylesheet" href={% static 'css/about.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="admin-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2>SmartKart Admin</h2>
+
+        <ul>
+
+            <li><i class="fa-solid fa-gauge"></i> Dashboard</li>
+
+            <li><i class="fa-solid fa-box"></i> Products</li>
+
+            <li><i class="fa-solid fa-cart-shopping"></i> Orders</li>
+
+            <li><i class="fa-solid fa-users"></i> Users</li>
+
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+
+            <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <h1>Admin Dashboard</h1>
+
+        <!-- STATS -->
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Products</h3>
+                <p>150</p>
+            </div>
+
+            <div class="card">
+                <h3>Orders</h3>
+                <p>320</p>
+            </div>
+
+            <div class="card">
+                <h3>Users</h3>
+                <p>1200</p>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>₹5,40,000</p>
+            </div>
+
+        </div>
+
+        <!-- ADD PRODUCT -->
+
+        <div class="add-product">
+
+            <h2>Add New Product</h2>
+
+            <input type="text"
+            placeholder="Product Name">
+
+            <input type="number"
+            placeholder="Price">
+
+            <input type="text"
+            placeholder="Category">
+
+            <button onclick="addProduct()">
+                Add Product
+            </button>
+
+        </div>
+
+        <!-- PRODUCTS TABLE -->
+
+        <div class="table-section">
+
+            <h2>Manage Products</h2>
+
+            <table>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Smart Watch</td>
+                    <td>₹1499</td>
+                    <td>
+                        <button class="edit">Edit</button>
+                        <button class="delete"
+                        onclick="deleteProduct(this)">
+                        Delete
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Earbuds</td>
+                    <td>₹999</td>
+                    <td>
+                        <button class="edit">Edit</button>
+                        <button class="delete"
+                        onclick="deleteProduct(this)">
+                        Delete
+                        </button>
+                    </td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- RECENT ORDERS -->
+
+        <div class="orders">
+
+            <h2>Recent Orders</h2>
+
+            <ul>
+
+                <li>Order #SK1001 - Delivered</li>
+
+                <li>Order #SK1002 - Shipped</li>
+
+                <li>Order #SK1003 - Processing</li>
+
+            </ul>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script>
+
+function addProduct(){
+    alert("Product Added Successfully");
+}
+
+function deleteProduct(btn){
+    btn.closest("tr").remove();
+}
+
+function logout(){
+    window.location.href="login-page/";
+}
+
+</script>
+
+</body>
+</html>

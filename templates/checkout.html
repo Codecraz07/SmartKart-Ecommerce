@@ -1,0 +1,138 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - SmartKart</title>
+
+<link rel="stylesheet" href={% static 'css/checkout.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="checkout-container">
+
+    <!-- LEFT SECTION -->
+
+    <div class="checkout-left">
+
+        <!-- ADDRESS -->
+
+        <div class="box">
+
+            <h3>1. DELIVERY ADDRESS</h3>
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="text" placeholder="Mobile Number" required>
+
+            <textarea placeholder="Full Address"></textarea>
+
+            <div class="row">
+
+                <input type="text" placeholder="City">
+
+                <input type="text" placeholder="State">
+
+            </div>
+
+            <input type="text" placeholder="PIN Code">
+
+        </div>
+
+        <!-- PAYMENT -->
+
+        <div class="box">
+
+            <h3>2. PAYMENT METHOD</h3>
+
+            <label>
+                <input type="radio" name="payment" checked>
+                UPI Payment
+            </label>
+
+            <label>
+                <input type="radio" name="payment">
+                Credit / Debit Card
+            </label>
+
+            <label>
+                <input type="radio" name="payment">
+                Net Banking
+            </label>
+
+            <label>
+                <input type="radio" name="payment">
+                Cash On Delivery
+            </label>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SECTION -->
+
+    <div class="checkout-right">
+
+        <div class="price-box">
+
+            <h3>PRICE DETAILS</h3>
+
+            <hr>
+
+            <div class="price-row">
+                <span>Price (2 Items)</span>
+                <span>₹7,998</span>
+            </div>
+
+            <div class="price-row">
+                <span>Discount</span>
+                <span class="green">- ₹5,500</span>
+            </div>
+
+            <div class="price-row">
+                <span>Delivery Charges</span>
+                <span class="green">FREE</span>
+            </div>
+
+            <hr>
+
+            <div class="price-row total">
+                <span>Total Amount</span>
+                <span>₹2,498</span>
+            </div>
+
+            <p class="save">
+                You will save ₹5,500 on this order
+            </p>
+
+            <button onclick="placeOrder()"
+            class="place-order">
+                PLACE ORDER
+            </button>
+
+        </div>
+
+    </div>
+
+    
+</div>
+
+<script>
+
+function placeOrder(){
+
+    alert("Order Placed Successfully!");
+
+    window.location.href="/order-success/";
+
+}
+
+</script>
+
+</body>
+</html>

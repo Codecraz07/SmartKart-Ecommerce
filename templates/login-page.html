@@ -1,0 +1,176 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartKart Login</title>
+
+
+    
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<div class="logo">
+<i class="fa-solid fa-cart-shopping"></i>
+<h2>Smart<span>Kart</span></h2>
+</div>
+
+<div class="tagline">
+Smart Shopping, Better Living
+</div>
+
+<div class="left-content">
+<h1>Welcome to<br><span>SmartKart</span></h1>
+
+<p>Your one-stop destination<br>
+for all your needs.</p>
+</div>
+
+
+
+<div class="features">
+
+<div class="feature">
+<i class="fa-solid fa-shield"></i>
+<span>Secure Payments</span>
+</div>
+
+<div class="feature">
+<i class="fa-solid fa-award"></i>
+<span>Best Quality</span>
+</div>
+
+<div class="feature">
+<i class="fa-solid fa-headset"></i>
+<span>24/7 Support</span>
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 SmartKart. All Rights Reserved.
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="login-card">
+
+<div class="lock">
+<i class="fa-solid fa-lock"></i>
+</div>
+
+<h2>Welcome Back!</h2>
+
+<p>Login to continue shopping with SmartKart</p>
+
+<div class="tabs">
+<div class="tab active" id="otpTab">Login with OTP</div>
+<div class="tab" id="passTab">Password Login</div>
+</div>
+
+<div id="otpForm">
+
+<label>Mobile Number</label>
+
+<div class="input-box">
+<input class="code" value="+91">
+<input class="mobile" placeholder="Enter your mobile number">
+</div>
+
+<button class="btn">Send OTP</button>
+
+
+</div>
+
+
+
+<div id="passwordForm">
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input class="full"
+           type="email"
+           name="email"
+           placeholder="Email Address"
+           required>
+
+    <input class="full"
+           type="password"
+           name="password"
+           placeholder="Password"
+           required>
+
+    <button type="submit" class="btn">
+        Login
+    </button>
+</form>
+
+<a href="/forgot-password/" class="forgot-link">
+    Forgot Password?
+</a>
+
+</div>
+
+
+
+<div class="note">
+<i class="fa-solid fa-shield"></i>
+We will send you a One Time Password on this number
+</div>
+
+<div class="or">
+<span>or continue with</span>
+</div>
+
+<div class="social">
+<a href="#"><i class="fa-brands fa-google"></i></a>
+<a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+<a href="#"><i class="fa-regular fa-envelope"></i></a>
+</div>
+
+<div class="signup">
+Don't have an account?
+<a href="/signup/">Sign Up</a>
+</div>
+
+
+<p>
+    <a href="/admin/">
+        Login as Admin
+    </a>
+</p>
+
+<div class="footer-links">
+Privacy Policy
+<span>|</span>
+Terms & Conditions
+<span>|</span>
+Help & Support
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>

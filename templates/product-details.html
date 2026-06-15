@@ -1,0 +1,159 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Details - SmartKart</title>
+
+<link rel="stylesheet" href={% static 'css/product-details.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="product-container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="product-image">
+
+        <img src="images/watch.jpg" alt="Smart Watch">
+
+        <div class="small-images">
+
+            <img src="images/watch.jpg">
+            <img src="images/watch.jpg">
+            <img src="images/watch.jpg">
+
+        </div>
+
+        <div class="action-buttons">
+
+            <button class="cart-btn"
+onclick="window.location.href='cart/'">
+    Add To Cart
+</button>
+
+
+<div class="reviews">
+
+<h2>Customer Reviews</h2>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>Excellent Product</p>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐
+<p>Good Quality</p>
+</div>
+
+</div>
+
+
+            <button class="buy-btn"
+onclick="window.location.href='/checkout/'">
+    Buy Now
+</button>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="product-info">
+
+        <h1>Smart Watch Pro Max</h1>
+
+        <div class="rating">
+            ⭐⭐⭐⭐⭐ 4.5 (125 Reviews)
+        </div>
+
+        <div class="price-section">
+
+            <span class="new-price">₹1,499</span>
+
+            <span class="old-price">₹4,999</span>
+
+            <span class="discount">70% OFF</span>
+
+        </div>
+
+        <p class="description">
+
+            Premium Smart Watch with Bluetooth Calling,
+            Heart Rate Monitor, SpO2 Tracking,
+            Fitness Tracking and Long Battery Life.
+
+        </p>
+
+        <h3>Available Offers</h3>
+
+        <ul class="offers">
+
+            <li>✅ Bank Offer - 10% Instant Discount</li>
+            <li>✅ Free Delivery</li>
+            <li>✅ No Cost EMI Available</li>
+            <li>✅ 7 Days Replacement</li>
+
+        </ul>
+
+        <h3>Product Highlights</h3>
+
+        <ul class="highlights">
+
+            <li>Bluetooth Calling</li>
+            <li>1.96 Inch HD Display</li>
+            <li>Water Resistant</li>
+            <li>Heart Rate Sensor</li>
+            <li>7 Days Battery Backup</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+<!-- RELATED PRODUCTS -->
+
+<section class="related">
+
+    <h2>Related Products</h2>
+
+    <div class="related-grid">
+
+        <div class="card">
+            <img src="images/earbuds.jpg">
+            <h3>Earbuds</h3>
+            <p>₹999</p>
+        </div>
+
+        <div class="card">
+            <img src="images/shoes.jpg">
+            <h3>Shoes</h3>
+            <p>₹2199</p>
+        </div>
+
+        <div class="card">
+            <img src="images/bag.jpg">
+            <h3>Backpack</h3>
+            <p>₹699</p>
+        </div>
+
+        <div class="card">
+            <img src="images/perfume.jpg">
+            <h3>Perfume</h3>
+            <p>₹299</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+.signup-container{
+    display:flex;
+    min-height:100vh;
+}
+
+.left-panel{
+    width:45%;
+    background:#0047ff;
+    color:white;
+    padding:80px 60px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:40px;
+}
+
+.logo i{
+    font-size:40px;
+    color:#ffd700;
+}
+
+.logo span{
+    color:#ffd700;
+}
+
+.left-panel h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.left-panel p{
+    font-size:22px;
+    line-height:1.6;
+}
+
+.right-panel{
+    width:55%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.signup-box{
+    width:450px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.signup-box h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.signup-box p{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    border:1px solid #ddd;
+    border-radius:8px;
+    margin-bottom:15px;
+    overflow:hidden;
+}
+
+.input-box i{
+    padding:15px;
+    color:#666;
+}
+
+.input-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    padding:15px;
+}
+
+.signup-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#0047ff;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.signup-btn:hover{
+    background:#0037cc;
+}
+
+.login-link{
+    text-align:center;
+    margin-top:20px;
+}
+
+.login-link a{
+    color:#0047ff;
+    text-decoration:none;
+    font-weight:600;
+}

@@ -1,0 +1,158 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartKart Cart</title>
+
+<link rel="stylesheet" href={% static 'css/cart.css'  %}>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="cart-container">
+
+    <!-- LEFT -->
+
+    <div class="cart-items">
+
+        <h2>My Cart (2)</h2>
+
+        <!-- ITEM 1 -->
+
+        <div class="cart-item">
+
+            <img src="https://images.jdmagicbox.com/quickquotes/images_main/samsung-smart-watch-28-02-2024-37-272767605-nfdz0s9b.png" alt="Watch">
+
+        
+
+            <div class="item-details">
+
+                <h3>Smart Watch Pro Max</h3>
+
+                <p class="seller">
+                    Seller: SmartKart Retail
+                </p>
+
+                <p class="price">
+                    ₹1,499
+                    <span>₹4,999</span>
+                    <span class="off">70% OFF</span>
+                </p>
+
+                <div class="qty">
+
+                    <button>-</button>
+
+                    <input type="text" value="1">
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="actions">
+
+                    <button>Save For Later</button>
+
+                    <button>Remove</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM 2 -->
+
+        <div class="cart-item">
+
+            <img src="https://m.media-amazon.com/images/I/61oPWuyuT2L._SL1500_.jpg">
+
+            <div class="item-details">
+
+                <h3>boAt Airdopes 141</h3>
+
+                <p class="seller">
+                    Seller: boAt Official
+                </p>
+
+                <p class="price">
+                    ₹999
+                    <span>₹2,999</span>
+                    <span class="off">66% OFF</span>
+                </p>
+
+                <div class="qty">
+
+                    <button>-</button>
+
+                    <input type="text" value="1">
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="actions">
+
+                    <button>Save For Later</button>
+
+                    <button>Remove</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="price-box">
+
+        <h3>PRICE DETAILS</h3>
+
+        <hr>
+
+        <div class="row">
+            <span>Price (2 Items)</span>
+            <span>₹7,998</span>
+        </div>
+
+        <div class="row">
+            <span>Discount</span>
+            <span class="green">- ₹5,500</span>
+        </div>
+
+        <div class="row">
+            <span>Delivery Charges</span>
+            <span class="green">FREE</span>
+        </div>
+
+        <hr>
+
+        <div class="row total">
+            <span>Total Amount</span>
+            <span>₹2,498</span>
+        </div>
+
+        <p class="save">
+            You will save ₹5,500 on this order
+        </p>
+
+       <button class="place-order"
+onclick="window.location.href='/checkout/'">
+    PLACE ORDER
+</button>
+        
+
+    </div>
+
+</div>
+
+</body>
+</html>
