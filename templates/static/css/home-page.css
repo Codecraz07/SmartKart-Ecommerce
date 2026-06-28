@@ -542,3 +542,81 @@ nav a:hover{
     }
 
 }
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+body{
+    overflow-x:hidden;
+}
+
+
+/* HEADER */
+
+header{
+    flex-direction:column;
+    height:auto;
+    padding:15px;
+}
+
+
+.logo{
+    justify-content:center;
+}
+
+
+.search-box{
+    width:100%;
+    margin:15px 0;
+}
+
+
+.search-box input{
+    width:100%;
+}
+
+
+/* NAVBAR */
+
+nav{
+    flex-wrap:wrap;
+    height:auto;
+    padding:10px;
+}
+
+
+nav a{
+    font-size:14px;
+    padding:8px;
+}
+
+
+
+/* CONTENT */
+
+.container{
+    width:100%;
+    padding:10px;
+}
+
+
+/* CARDS */
+
+.product-grid{
+    grid-template-columns:1fr;
+}
+
+
+.card{
+    width:100%;
+}
+
+
+/* IMAGE */
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+}

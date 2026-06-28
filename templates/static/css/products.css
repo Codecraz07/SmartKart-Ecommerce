@@ -223,3 +223,37 @@ background:white !important;
 border:1px solid #0047ff !important;
 color:#0047ff !important;
 }
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+
+.sidebar{
+    width:100%;
+}
+
+
+.content{
+    width:100%;
+    padding:10px;
+}
+
+
+.product-grid{
+    grid-template-columns:1fr;
+}
+
+
+.title-row{
+    flex-direction:column;
+}
+
+
+.filter-row{
+    flex-direction:column;
+}
+
+}
